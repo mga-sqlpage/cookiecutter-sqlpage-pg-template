@@ -1,0 +1,6 @@
+{
+  "listen_on": "{{ cookiecutter.sqlpage_listen_on }}",
+  "database_url": "postgres://{{ cookiecutter.postgresql_user }}:{{ cookiecutter.postgresql_pass }}@{{ cookiecutter.postgresql_host }}:{{ cookiecutter.postgresql_port }}/{{ cookiecutter.postgresql_name }}",
+  "allow_exec": false,
+  "web_root": "./{{ cookiecutter.project_slug }}/{{ cookiecutter.sqlpage_web_root }}"
+}

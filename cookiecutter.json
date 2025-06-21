@@ -1,0 +1,24 @@
+{
+  "project_name": "My SQLPage Project",
+  "project_slug": "{{ cookiecutter.project_name.lower()|replace(' ', '_')|replace('-', '_')|replace('.', '_')|trim() }}",
+  "description": "Behold My SQLPage Project!",
+  "author_name": "Anonymous",
+  "domain_name": "example.com",
+  "email": "{{ cookiecutter.author_name.lower() | trim() |replace(' ', '-') }}@{{ cookiecutter.domain_name.lower() | trim() }}",
+  "version": "0.1.0",
+  "open_source_license": [
+    "MIT",
+    "BSD",
+    "GPLv3",
+    "Apache Software License 2.0",
+    "Not open source"
+  ],
+  "timezone": "UTC",
+  "postgresql_host": "127.0.0.1",
+  "postgresql_port": "5432",
+  "postgresql_name": "{{ cookiecutter.project_slug }}",
+  "postgresql_user": "{{ cookiecutter.author_name.lower() | trim() |replace(' ', '-') }}",
+  "postgresql_pass": "{{ cookiecutter.author_name.lower() | trim() |replace(' ', '-') }}2025",
+  "sqlpage_listen_on": "localhost:8080",
+  "sqlpage_web_root": "www"
+}
