@@ -6,6 +6,9 @@
   "domain_name": "example.com",
   "email": "{{ cookiecutter.author_name.lower() | trim() |replace(' ', '-') }}@{{ cookiecutter.domain_name.lower() | trim() }}",
   "version": "0.1.0",
+  "timestamp1": "",
+  "timestamp2": "",
+  "__gitignore": ".gitignore",
   "open_source_license": [
     "MIT",
     "BSD",
